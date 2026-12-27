@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://linktr.ee/RogerioSiqueira">
-    <img src="img/Banner.jpeg" alt="Rogério Siqueira - Senior Software Engineer & Tech Lead" width="100%">
+    <img src="img/Banner_V2.jpeg" alt="Rogério Siqueira - Senior Software Engineer & Tech Lead" width="100%">
   </a>
 </p>
 
