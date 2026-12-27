@@ -30,6 +30,15 @@
 
 ---
 
+### ⭐ Featured Projects
+
+- **[feitu](https://github.com/RogerioProgramador/feitu)** — Daily checklist PWA with integrated timers, time segments and daily analytics. Java 21, Spring Boot, Vue 3, JWT, Web Push, CI/CD and cloud deployment.
+- **[poc_agent_memory](https://github.com/RogerioProgramador/poc_agent_memory)** — Proof of concept for AI agent memory architecture with Spring Boot and Spring AI, exploring how conversational agents persist and retrieve user context across sessions.
+- **[second_brain_api](https://github.com/RogerioProgramador/second_brain_api)** — Personal second-brain API in Java and Spring Boot over StackSpot AI RAG, built to query meetings, repository documentation and accumulated notes.
+- **[custodian](https://github.com/RogerioProgramador/custodian)** — Desktop app in Go and Wails, with a React and TypeScript frontend, to index, search and organize local files with AI assistance.
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
 <table>
