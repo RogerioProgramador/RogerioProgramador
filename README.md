@@ -66,22 +66,3 @@
     </td>
   </tr>
 </table>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/RogerioProgramador?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=RogerioProgramador&count_private=true&show_icons=true&hide=issues&hide_border=false&theme=algolia" alt="Rogério's GitHub stats" height="175">
-  </a>
-  <a href="https://github.com/RogerioProgramador?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RogerioProgramador&hide=html,handlebars,Starlark,php,Jupyter%20Notebook&langs_count=15&layout=compact&theme=algolia&hide_border=false" alt="Rogério's Top Languages" height="175">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <sub>Let's connect! Drop me an email at <a href="mailto:rogeriosiqueiralima@gmail.com">rogeriosiqueiralima@gmail.com</a> or reach out on <a href="https://www.linkedin.com/in/rogerioslf/">LinkedIn</a>. 🚀</sub>
-</p>
